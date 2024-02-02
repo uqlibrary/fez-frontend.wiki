@@ -5,5 +5,7 @@ The staging server can only be seen on VPN.
 e.g. change uqresearch to uqstaff
 fixRecord cypress test fail. 
 
+3. Personal branch works without specially disabling CORS for Firefox/Chrome/Safari. 
+But it might not work on Edge and need to reset the browser to make it work. 
 
 To be continued. 
