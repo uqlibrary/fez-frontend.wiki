@@ -11,11 +11,15 @@ fixRecord cypress test fail.
 But it might not work on Edge and need to reset the browser to make it work. 
 
 4. Preview the jest test page:
+
 import { preview } from 'test-utils';
+
 after setup, put below, 
 preview.debug();
+
 running from the command line 
 npm run jest-preview
+
 then run the test contains preview.debug(), it'll show preview at that point. 
 
 To be continued. 
