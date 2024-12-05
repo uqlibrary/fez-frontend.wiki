@@ -22,4 +22,13 @@ npm run jest-preview
 
 then run the test contains preview.debug(), it'll show preview at that point. 
 
+5. To ignore the strict rules to test code easily
+
+In .eslintrc, comment related rule out
+
+//    "no-unused-vars": [2, {          // http://eslint.org/docs/rules/no-unused-vars
+//      "vars": "local",
+//      "args": "after-used"
+//    }],
+
 To be continued. 
