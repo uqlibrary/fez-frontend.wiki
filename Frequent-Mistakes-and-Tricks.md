@@ -26,9 +26,11 @@ then run the test contains preview.debug(), it'll show preview at that point.
 
 In .eslintrc, comment related rule out
 
-`//    "no-unused-vars": [2, {          // http://eslint.org/docs/rules/no-unused-vars`
-`//      "vars": "local",`
-`//      "args": "after-used"`
-`//    }],`
+```
+//    "no-unused-vars": [2, {          // http://eslint.org/docs/rules/no-unused-vars
+//      "vars": "local",
+//      "args": "after-used"
+//    }],
+```
 
 To be continued. 
