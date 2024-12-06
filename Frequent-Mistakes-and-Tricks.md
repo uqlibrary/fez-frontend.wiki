@@ -24,7 +24,9 @@ then run the test contains preview.debug(), it'll show preview at that point.
 
 5. To ignore the strict rules to test code easily
 
-In .eslintrc, comment related rule out
+In .eslintrc, comment related rule out. 
+
+Changing .eslintrc requires to restart "npm run start:mock" etc.
 
 ```
 //    "no-unused-vars": [2, {          // http://eslint.org/docs/rules/no-unused-vars
