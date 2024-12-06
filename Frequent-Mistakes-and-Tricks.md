@@ -31,6 +31,12 @@ In .eslintrc, comment related rule out
 //      "vars": "local",
 //      "args": "after-used"
 //    }],
+
+//change error to off to disable prettier errors
+"prettier/prettier": "off",
+
 ```
+
+
 
 To be continued. 
