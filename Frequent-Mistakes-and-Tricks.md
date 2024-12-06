@@ -32,9 +32,6 @@ In .eslintrc, comment related rule out
 //      "args": "after-used"
 //    }],
 
-//change error to off to disable prettier errors
-"prettier/prettier": "off",
-
 ```
 
 
