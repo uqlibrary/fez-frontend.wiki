@@ -36,6 +36,8 @@ Changing .eslintrc requires to restart "npm run start:mock" etc.
 
 ```
 
+6. When running front-end against staging backend, to make chrome login works, besides login to https://www.library.uq.edu.au/, also need to 
+Untick Secure column for both UQLID and UQLID_USER_GROUP
 
 
 To be continued. 
