@@ -41,10 +41,12 @@ Untick Secure column for both UQLID and UQLID_USER_GROUP
 
 
 7. When connecting VPN, http://dev-espace.library.uq.edu.au:3000/ stop working
+
 Use below to verify what's listened:
 ```lsof -i :3000```
 
 Restart the local server to resolve it, e.g. 
+
 ```npm run start:url```
 
 To be continued. 
