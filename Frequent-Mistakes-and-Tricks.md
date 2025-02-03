@@ -49,4 +49,16 @@ Restart the local server to resolve it, e.g.
 
 ```npm run start:url```
 
+8. Debug mockApi
+```
+        mockApi.onAny().reply(config => {
+            console.log(
+                `Request made with method: ${config.method}, url: ${config.url}, params: ${JSON.stringify(
+                    config.params,
+                )}`,
+            );
+            return [200, {}];
+        });
+```
+
 To be continued. 
