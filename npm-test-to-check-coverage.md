@@ -16,3 +16,5 @@ npm test -- path/to/test1.test.js path/to/test2.test.js --coverage
 
 npm test -- /Users/uqqzeng2/test/fez-frontend/src/modules/SharedComponents/Meta/components/Meta.test.js --coverage
 ```
+
+After run the command, check coverage/jest/index.html
