@@ -10,7 +10,7 @@ git commit -m "Cherry-picked latest file"
 git branch --contains branchB
 ```
 
-3. git got back to merge before
+3. git go back to merge before
 
 ```
 #find the hash before the merge, looking for the one before "merge yourBranchName"
