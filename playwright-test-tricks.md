@@ -5,5 +5,7 @@ npm run test:e2e -- playwright/tests/adminPages/spaces/bookablespacesSpaceEditEx
 ```
 
 2. Debug test
+```
 npx playwright test playwright/tests/homepage/navigationPanels.spec.ts \
   -g "header.*Big 6 Nav.*displays correctly.*mobile displays correctly$" --headed --debug
+```
